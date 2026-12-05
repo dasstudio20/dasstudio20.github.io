@@ -9,7 +9,7 @@
   <link rel="shortcut icon" type="image/png" href="./favicon.png" />
   <link rel="apple-touch-icon" href="./favicon.png" />
   <meta property="og:title" content="Privacy Policy — Tile Atlas" />
-  <meta property="og:description" content="Tile Atlas is a 100% offline triple-match puzzle game. Zero personal data collected." />
+  <meta property="og:description" content="Privacy Policy for Tile Atlas — offline-first triple-match puzzle game using Google Firebase Analytics &amp; Crashlytics for stability and level balance." />
   <meta property="og:image" content="./favicon.png" />
   <style>
     :root {
@@ -150,39 +150,40 @@
     <article id="policy-en">
       <div class="card">
         <div class="meta">
-          <strong>Effective Date:</strong> December 2, 2026 &nbsp;·&nbsp;
+          <strong>Effective Date:</strong> December 5, 2026 &nbsp;·&nbsp;
           <strong>App:</strong> Tile Atlas (<code>com.cozyatlas.tilematch</code>)
         </div>
         <div class="summary-banner">
-          <strong>In short:</strong> Tile Atlas is a <strong>100% offline</strong> puzzle game. We do <strong>not</strong> collect, store on external servers, sell, or share any personal data.
+          <strong>In short:</strong> Tile Atlas is an <strong>offline-first</strong> puzzle game with no accounts and no ads. We do <strong>not</strong> collect personally identifiable information (name, email, contacts, or precise location) and never sell your data. We use <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> solely to fix crashes and improve level balance.
         </div>
 
         <h2>1. Information We Collect</h2>
-        <p>Tile Atlas does <strong>not</strong> collect any personal information or usage analytics. Specifically:</p>
+        <p>Tile Atlas does <strong>not</strong> require registration or sign-in and does not collect personally identifiable information. To maintain app stability and balance puzzle difficulty, the Android app integrates two Google Firebase services:</p>
         <ul>
-          <li>No account registration, sign-in, or personal profile is required.</li>
-          <li>No third-party advertising SDKs, analytics trackers, or crash-reporting trackers are included.</li>
-          <li>No location, contacts, camera, microphone, or device advertising IDs are accessed.</li>
+          <li><strong>Google Firebase Analytics:</strong> Collects anonymous, aggregated gameplay and usage events (such as level started/completed/failed, booster usage, session counts, app version, device model, OS version, and Firebase App Instance ID).</li>
+          <li><strong>Google Firebase Crashlytics:</strong> Collects crash stack traces, non-fatal error logs, device state at the time of a crash (OS version, device model, current level/mode), and a Crashlytics installation UUID so we can diagnose and fix bugs.</li>
+          <li><strong>What we do NOT collect:</strong> No accounts, no third-party ad SDKs, no contacts, camera, microphone, or precise GPS location.</li>
         </ul>
+        <p>Data processed by Firebase is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a> documentation.</p>
       </div>
 
       <div class="card">
         <h2>2. Local Storage on Your Device</h2>
         <p>To save your game progress (current level, gems, boosters, unlocked themes, icon packs, tile frames, passport stamps, daily challenge history, and sound/language preferences), Tile Atlas stores data locally on your device using standard browser/WebView local storage.</p>
         <ul>
-          <li>This data never leaves your device unless you manually copy and export your JSON save code in <em>Settings → Save Data Backup &amp; Restore</em>.</li>
+          <li>Your save progress stays on your device unless you manually copy and export your JSON save code in <em>Settings → Save Data Backup &amp; Restore</em>.</li>
           <li>You can permanently delete all locally stored game data at any time by clearing the app’s storage in Android Settings or uninstalling the app.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>3. Permissions</h2>
-        <p>Tile Atlas declares the standard Android <code>INTERNET</code> permission required by the Capacitor WebView runtime container to load locally bundled app assets. The app does not transmit personal data over the internet.</p>
+        <h2>3. Permissions &amp; Offline Play</h2>
+        <p>Tile Atlas is fully playable offline. The Android <code>INTERNET</code> permission is used to load locally bundled WebView assets and, when an internet connection is available, to transmit queued anonymous analytics and crash diagnostics to Google Firebase.</p>
       </div>
 
       <div class="card">
         <h2>4. Children’s Privacy</h2>
-        <p>Because Tile Atlas does not collect any personal information from any user, it does not knowingly collect personal data from children under 13 (or the applicable minimum age in your jurisdiction).</p>
+        <p>Tile Atlas does not knowingly collect personally identifiable information from children under 13 (or the applicable minimum age in your jurisdiction). If you believe a child has provided personal information via support email, please contact us and we will promptly delete it.</p>
       </div>
 
       <div class="card">
@@ -201,39 +202,40 @@
     <article id="policy-vi" class="hidden">
       <div class="card">
         <div class="meta">
-          <strong>Ngày hiệu lực:</strong> 02/12/2026 &nbsp;·&nbsp;
+          <strong>Ngày hiệu lực:</strong> 05/12/2026 &nbsp;·&nbsp;
           <strong>Ứng dụng:</strong> Tile Atlas (<code>com.cozyatlas.tilematch</code>)
         </div>
         <div class="summary-banner">
-          <strong>Tóm tắt ngắn gọn:</strong> Tile Atlas là trò chơi giải đố <strong>100% offline</strong>. Chúng tôi <strong>không</strong> thu thập, không lưu trữ trên máy chủ ngoài, không bán và không chia sẻ bất kỳ dữ liệu cá nhân nào của bạn.
+          <strong>Tóm tắt ngắn gọn:</strong> Tile Atlas là trò chơi giải đố <strong>ưu tiên offline</strong>, không cần tài khoản và không chứa quảng cáo. Chúng tôi <strong>không</strong> thu thập thông tin định danh cá nhân (họ tên, email, danh bạ hay vị trí chính xác) và không bao giờ bán dữ liệu. Ứng dụng chỉ sử dụng <strong>Google Firebase Analytics</strong> và <strong>Firebase Crashlytics</strong> để sửa lỗi crash và cân bằng độ khó màn chơi.
         </div>
 
         <h2>1. Thông tin chúng tôi thu thập</h2>
-        <p>Tile Atlas <strong>không</strong> thu thập bất kỳ dữ liệu cá nhân hay dữ liệu theo dõi hành vi nào. Cụ thể:</p>
+        <p>Tile Atlas <strong>không</strong> yêu cầu đăng ký tài khoản hay đăng nhập và không thu thập thông tin định danh cá nhân. Để đảm bảo độ ổn định và cải thiện trải nghiệm màn chơi, ứng dụng Android tích hợp hai dịch vụ của Google Firebase:</p>
         <ul>
-          <li>Không yêu cầu đăng ký tài khoản, đăng nhập hay cung cấp thông tin cá nhân.</li>
-          <li>Không tích hợp SDK quảng cáo bên thứ ba, không tích hợp công cụ theo dõi hành vi (analytics) hay định danh quảng cáo.</li>
-          <li>Không truy cập vị trí, danh bạ, camera, micro hay mã định danh thiết bị.</li>
+          <li><strong>Google Firebase Analytics:</strong> Ghi nhận các sự kiện sử dụng ẩn danh, tổng hợp (như bắt đầu/thắng/thua màn chơi, dùng trợ giúp, số phiên chơi, phiên bản ứng dụng, dòng máy, phiên bản hệ điều hành và mã phiên bản cài đặt Firebase App Instance ID).</li>
+          <li><strong>Google Firebase Crashlytics:</strong> Ghi nhận báo cáo lỗi crash, nhật ký ngoại lệ kỹ thuật, trạng thái thiết bị tại thời điểm lỗi (hệ điều hành, dòng máy, màn chơi/chế độ hiện tại) và mã cài đặt Crashlytics UUID để chúng tôi phát hiện và khắc phục lỗi nhanh chóng.</li>
+          <li><strong>Những gì chúng tôi KHÔNG thu thập:</strong> Không tài khoản, không SDK quảng cáo bên thứ ba, không truy cập danh bạ, camera, micro hay vị trí GPS chính xác.</li>
         </ul>
+        <p>Dữ liệu do Firebase xử lý tuân thủ <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a> và tài liệu <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Quyền riêng tư &amp; Bảo mật Firebase</a>.</p>
       </div>
 
       <div class="card">
         <h2>2. Lưu trữ dữ liệu cục bộ trên thiết bị</h2>
-        <p>Để ghi nhớ tiến trình chơi (màn hiện tại, kim cương, trợ giúp, cảnh quan, bộ icon, khung bài, tem Hộ chiếu, lịch Thử thách hằng ngày và tùy chọn âm thanh/ngôn ngữ), Tile Atlas chỉ lưu dữ liệu cục bộ ngay trên thiết bị của bạn thông qua bộ nhớ nội bộ của ứng dụng.</p>
+        <p>Để ghi nhớ tiến trình chơi (màn hiện tại, kim cương, trợ giúp, cảnh quan, bộ icon, khung bài, tem Hộ chiếu, lịch Thử thách hằng ngày và tùy chọn âm thanh/ngôn ngữ), Tile Atlas lưu dữ liệu cục bộ ngay trên thiết bị của bạn thông qua bộ nhớ nội bộ của ứng dụng.</p>
         <ul>
-          <li>Dữ liệu này không bao giờ tự động rời khỏi thiết bị, trừ khi bạn chủ động sao chép mã JSON trong mục <em>Cài đặt → Sao lưu &amp; Khôi phục dữ liệu</em>.</li>
+          <li>Tiến trình chơi của bạn nằm trên thiết bị và không tự động tải lên máy chủ ngoài, trừ khi bạn chủ động sao chép mã JSON trong mục <em>Cài đặt → Sao lưu &amp; Khôi phục dữ liệu</em>.</li>
           <li>Bạn có thể xóa vĩnh viễn toàn bộ dữ liệu cục bộ bất cứ lúc nào bằng cách chọn Xóa dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt trò chơi.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>3. Quyền ứng dụng</h2>
-        <p>Ứng dụng có khai báo quyền <code>INTERNET</code> mặc định của nền tảng Capacitor WebView để nạp tài nguyên đóng gói sẵn trên máy. Trò chơi không gửi dữ liệu cá nhân của bạn ra ngoài Internet.</p>
+        <h2>3. Quyền ứng dụng &amp; Chơi Offline</h2>
+        <p>Tile Atlas vẫn chơi trọn vẹn khi không có Internet. Quyền <code>INTERNET</code> trên Android được dùng để nạp tài nguyên WebView đóng gói sẵn và, khi thiết bị có kết nối mạng, gửi các sự kiện phân tích ẩn danh &amp; báo cáo lỗi crash lên Google Firebase.</p>
       </div>
 
       <div class="card">
         <h2>4. Quyền riêng tư của trẻ em</h2>
-        <p>Vì Tile Atlas không thu thập bất kỳ dữ liệu cá nhân nào từ người dùng, chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu theo quy định pháp luật tại địa phương của bạn).</p>
+        <p>Tile Atlas không cố ý thu thập thông tin định danh cá nhân từ trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu theo quy định pháp luật tại địa phương của bạn). Nếu bạn phát hiện trẻ nhỏ đã gửi thông tin cá nhân qua email hỗ trợ, vui lòng liên hệ để chúng tôi xóa bỏ ngay lập tức.</p>
       </div>
 
       <div class="card">
