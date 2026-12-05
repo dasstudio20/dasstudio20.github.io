@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#256d3b" />
+  <title>Privacy Policy — Tile Atlas</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="./favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <meta property="og:title" content="Privacy Policy — Tile Atlas" />
+  <meta property="og:description" content="Tile Atlas is a 100% offline triple-match puzzle game. Zero personal data collected." />
+  <meta property="og:image" content="./favicon.png" />
+  <style>
+    :root {
+      --bg: #f4f8f4;
+      --surface: #ffffff;
+      --surface-soft: #eef5ef;
+      --primary: #256d3b;
+      --primary-dark: #194d29;
+      --text: #1b241d;
+      --muted: #4b5a4f;
+      --border: #d5e2d8;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      padding: 32px 20px 28px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .app-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      margin: 0 auto 12px;
+      display: block;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 15px;
+    }
+    .lang-bar {
+      display: inline-flex;
+      gap: 8px;
+      margin-top: 18px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 160ms ease, color 160ms ease;
+    }
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--primary-dark);
+    }
+    main {
+      max-width: 780px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 24px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(25, 77, 41, 0.05);
+    }
+    .summary-banner {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      font-size: 15px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: var(--primary-dark);
+    }
+    p { margin: 0 0 12px; font-size: 15.5px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; font-size: 15.5px; }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    code {
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      padding: 12px 16px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="app-icon" src="./favicon.png" alt="Tile Atlas App Icon" width="68" height="68" />
+    <h1>Tile Atlas</h1>
+    <p id="header-sub">Privacy Policy / Chính sách quyền riêng tư</p>
+    <div class="lang-bar" role="tablist" aria-label="Language">
+      <button id="btn-en" class="lang-btn active" type="button" onclick="setLang('en')">English</button>
+      <button id="btn-vi" class="lang-btn" type="button" onclick="setLang('vi')">Tiếng Việt</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ENGLISH VERSION -->
+    <article id="policy-en">
+      <div class="card">
+        <div class="meta">
+          <strong>Effective Date:</strong> December 2, 2026 &nbsp;·&nbsp;
+          <strong>App:</strong> Tile Atlas (<code>com.cozyatlas.tilematch</code>)
+        </div>
+        <div class="summary-banner">
+          <strong>In short:</strong> Tile Atlas is a <strong>100% offline</strong> puzzle game. We do <strong>not</strong> collect, store on external servers, sell, or share any personal data.
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>Tile Atlas does <strong>not</strong> collect any personal information or usage analytics. Specifically:</p>
+        <ul>
+          <li>No account registration, sign-in, or personal profile is required.</li>
+          <li>No third-party advertising SDKs, analytics trackers, or crash-reporting trackers are included.</li>
+          <li>No location, contacts, camera, microphone, or device advertising IDs are accessed.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Local Storage on Your Device</h2>
+        <p>To save your game progress (current level, gems, boosters, unlocked themes, icon packs, tile frames, passport stamps, daily challenge history, and sound/language preferences), Tile Atlas stores data locally on your device using standard browser/WebView local storage.</p>
+        <ul>
+          <li>This data never leaves your device unless you manually copy and export your JSON save code in <em>Settings → Save Data Backup &amp; Restore</em>.</li>
+          <li>You can permanently delete all locally stored game data at any time by clearing the app’s storage in Android Settings or uninstalling the app.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Permissions</h2>
+        <p>Tile Atlas declares the standard Android <code>INTERNET</code> permission required by the Capacitor WebView runtime container to load locally bundled app assets. The app does not transmit personal data over the internet.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Children’s Privacy</h2>
+        <p>Because Tile Atlas does not collect any personal information from any user, it does not knowingly collect personal data from children under 13 (or the applicable minimum age in your jurisdiction).</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy if future versions of Tile Atlas introduce optional online features (such as cloud saves, ads, or in-app purchases). Any updates will be published on this page with a revised Effective Date.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Contact &amp; Support</h2>
+        <p>If you have any questions or support requests regarding Tile Atlas or this Privacy Policy, please contact us at:</p>
+        <p><strong>Email:</strong> <a id="email-en" href="mailto:dasstudio20@gmail.com">dasstudio20@gmail.com</a></p>
+      </div>
+    </article>
+
+    <!-- VIETNAMESE VERSION -->
+    <article id="policy-vi" class="hidden">
+      <div class="card">
+        <div class="meta">
+          <strong>Ngày hiệu lực:</strong> 02/12/2026 &nbsp;·&nbsp;
+          <strong>Ứng dụng:</strong> Tile Atlas (<code>com.cozyatlas.tilematch</code>)
+        </div>
+        <div class="summary-banner">
+          <strong>Tóm tắt ngắn gọn:</strong> Tile Atlas là trò chơi giải đố <strong>100% offline</strong>. Chúng tôi <strong>không</strong> thu thập, không lưu trữ trên máy chủ ngoài, không bán và không chia sẻ bất kỳ dữ liệu cá nhân nào của bạn.
+        </div>
+
+        <h2>1. Thông tin chúng tôi thu thập</h2>
+        <p>Tile Atlas <strong>không</strong> thu thập bất kỳ dữ liệu cá nhân hay dữ liệu theo dõi hành vi nào. Cụ thể:</p>
+        <ul>
+          <li>Không yêu cầu đăng ký tài khoản, đăng nhập hay cung cấp thông tin cá nhân.</li>
+          <li>Không tích hợp SDK quảng cáo bên thứ ba, không tích hợp công cụ theo dõi hành vi (analytics) hay định danh quảng cáo.</li>
+          <li>Không truy cập vị trí, danh bạ, camera, micro hay mã định danh thiết bị.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Lưu trữ dữ liệu cục bộ trên thiết bị</h2>
+        <p>Để ghi nhớ tiến trình chơi (màn hiện tại, kim cương, trợ giúp, cảnh quan, bộ icon, khung bài, tem Hộ chiếu, lịch Thử thách hằng ngày và tùy chọn âm thanh/ngôn ngữ), Tile Atlas chỉ lưu dữ liệu cục bộ ngay trên thiết bị của bạn thông qua bộ nhớ nội bộ của ứng dụng.</p>
+        <ul>
+          <li>Dữ liệu này không bao giờ tự động rời khỏi thiết bị, trừ khi bạn chủ động sao chép mã JSON trong mục <em>Cài đặt → Sao lưu &amp; Khôi phục dữ liệu</em>.</li>
+          <li>Bạn có thể xóa vĩnh viễn toàn bộ dữ liệu cục bộ bất cứ lúc nào bằng cách chọn Xóa dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt trò chơi.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Quyền ứng dụng</h2>
+        <p>Ứng dụng có khai báo quyền <code>INTERNET</code> mặc định của nền tảng Capacitor WebView để nạp tài nguyên đóng gói sẵn trên máy. Trò chơi không gửi dữ liệu cá nhân của bạn ra ngoài Internet.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Quyền riêng tư của trẻ em</h2>
+        <p>Vì Tile Atlas không thu thập bất kỳ dữ liệu cá nhân nào từ người dùng, chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu theo quy định pháp luật tại địa phương của bạn).</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Thay đổi chính sách</h2>
+        <p>Chính sách này có thể được cập nhật nếu các phiên bản trong tương lai bổ sung tính năng trực tuyến tùy chọn (như lưu đám mây, quảng cáo hoặc mua hàng trong ứng dụng). Mọi thay đổi sẽ được cập nhật trực tiếp tại trang này kèm ngày hiệu lực mới.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Liên hệ &amp; Hỗ trợ</h2>
+        <p>Nếu bạn có câu hỏi hoặc cần hỗ trợ liên quan đến Tile Atlas hay Chính sách quyền riêng tư này, vui lòng liên hệ qua email:</p>
+        <p><strong>Email:</strong> <a id="email-vi" href="mailto:dasstudio20@gmail.com">dasstudio20@gmail.com</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Tile Atlas · <code>com.cozyatlas.tilematch</code>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      var isVi = lang === 'vi';
+      document.getElementById('policy-en').classList.toggle('hidden', isVi);
+      document.getElementById('policy-vi').classList.toggle('hidden', !isVi);
+      document.getElementById('btn-en').classList.toggle('active', !isVi);
+      document.getElementById('btn-vi').classList.toggle('active', isVi);
+      document.documentElement.lang = isVi ? 'vi' : 'en';
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'vi' || q === 'en') {
+        setLang(q);
+      }
+    })();
+  </script>
+</body>
+</html>
